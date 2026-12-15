@@ -37,3 +37,112 @@ edge termination, and device imperfections.
 These analytical results will serve as initial
 verification cases for the Python breakdown voltage
 model developed in Phase 5.
+
+
+## Phase 1.3 — Effective Density of States and Intrinsic Carrier Concentration
+
+### Objective
+
+Investigate the relationship between semiconductor bandgap,
+effective density of states, temperature, and intrinsic
+carrier concentration. Establish analytical reference
+values for verification of the Python simulation.
+
+### Material Parameters
+
+| Parameter | Silicon | 4H-SiC |
+|---|---:|---:|
+| Bandgap (eV) | 1.12 | 3.26 |
+| Nc at 300 K (cm^-3) | 2.8e19 | 1.8e19 |
+| Nv at 300 K (cm^-3) | 1.04e19 | 2.1e19 |
+
+### Governing Equations
+
+Thermal voltage:
+
+$$
+V_T = \frac{k_BT}{q}
+$$
+
+Temperature-dependent effective density of states:
+
+$$
+N_C(T)=N_C(300)\left(\frac{T}{300}\right)^{3/2}
+$$
+
+$$
+N_V(T)=N_V(300)\left(\frac{T}{300}\right)^{3/2}
+$$
+
+Intrinsic carrier concentration:
+
+$$
+n_i=\sqrt{N_CN_V}\exp\left(-\frac{E_g}{2k_BT}\right)
+$$
+
+### Analytical Results
+
+| Parameter | Silicon | 4H-SiC |
+|---|---:|---:|
+| Thermal voltage at 300 K (V) | 0.02585 | 0.02585 |
+| Thermal voltage at 600 K (V) | 0.05170 | 0.05170 |
+| Intrinsic carrier concentration at 300 K (cm^-3) | 6.68e9 | 8.06e-9 |
+| Intrinsic carrier concentration at 600 K (cm^-3) | 9.53e14 | 1.11e6 |
+
+At 300 K, silicon has approximately 8.3e17 times the
+intrinsic carrier concentration of 4H-SiC.
+
+At 600 K, this ratio decreases to approximately 8.6e8.
+
+### Engineering Observations
+
+- Silicon and 4H-SiC have comparable effective densities
+  of states but significantly different intrinsic carrier
+  concentrations.
+- The wider bandgap of 4H-SiC substantially reduces
+  thermally generated electron-hole pairs.
+- Intrinsic carrier concentration increases with temperature
+  for both semiconductor materials.
+- The lower intrinsic carrier concentration of SiC contributes
+  to lower ideal reverse saturation current and improved
+  high-temperature operating capabilities.
+- Intrinsic carrier concentration will directly influence
+  built-in potential, minority carrier concentrations,
+  and diode current-voltage characteristics in later phases.
+
+### Modeling Assumptions and Limitations
+
+- Nondegenerate semiconductor statistics.
+- Thermal equilibrium.
+- Constant semiconductor bandgap.
+- Constant density-of-states effective masses.
+- Effective densities of states scale with T^(3/2).
+- Preliminary material parameters remain subject to
+  literature verification.
+- Actual device leakage also depends on defects,
+  recombination, and other physical mechanisms.
+
+Temperature-dependent bandgap models will be incorporated
+in Phase 6 to improve physical accuracy.
+
+### Engineering Decisions
+
+- Calculate intrinsic carrier concentration dynamically
+  rather than hardcoding published values.
+- Use 300 K as the reference temperature.
+- Use cm-based units for semiconductor concentrations.
+- Use electronvolts for bandgap energy and the corresponding
+  Boltzmann constant in eV/K.
+- Use the analytical results above as numerical verification
+  cases for the Python implementation.
+
+### References
+
+- Reference [1]: Kimoto, Material Science and Device Physics
+  in SiC Technology for High-Voltage Power Devices.
+- Reference [2]: Kimoto and Cooper, Fundamentals of Silicon
+  Carbide Technology.
+
+### Next Steps
+
+Proceed to Phase 1.4: Python Development Environment.
