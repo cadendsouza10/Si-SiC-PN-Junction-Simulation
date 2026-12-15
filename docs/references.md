@@ -31,6 +31,35 @@ Provides initial material parameters for PN junction
 electrostatics, carrier transport, reverse breakdown,
 and thermal modeling.
 
+
+
+
+
+## [2] Effective Density of States and Carrier Concentrations
+
+T. Kimoto and J. A. Cooper, Fundamentals of Silicon
+Carbide Technology: Growth, Characterization, Devices
+and Applications, Wiley-IEEE Press, 2014.
+
+### Relevant Information
+
+- Chapter 2, page 22
+- Figure 2.14
+- Effective density of states
+- Intrinsic carrier concentration
+- Temperature-dependent semiconductor properties
+
+### Extracted Parameters
+
+- 4H-SiC conduction band effective density of states
+- 4H-SiC valence band effective density of states
+- Published intrinsic carrier concentration
+
+### Application to Project
+
+Provides material parameters and reference curves for
+carrier concentration modeling and numerical validation.
+
 ### Considerations
 
 Material parameters may depend on temperature, doping
