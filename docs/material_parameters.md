@@ -50,3 +50,41 @@ used in the computational modeling of silicon and
 ## References
 
 [1] See [Scientific References](references.md).
+
+
+
+
+
+
+## Carrier Concentration Parameters
+
+| Parameter | Symbol | Si | 4H-SiC | Units |
+|---|---|---:|---:|---|
+| Conduction band effective DOS | Nc | 2.8e19 | 1.8e19 | cm^-3 |
+| Valence band effective DOS | Nv | 1.04e19 | 2.1e19 | cm^-3 |
+| Published intrinsic concentration | ni | ~1e10 | ~5e-9 | cm^-3 |
+
+### Sources
+
+- 4H-SiC parameters: Reference [2], Chapter 2.
+- Silicon DOS: Conventional textbook approximations;
+  specific reference to be verified.
+
+### Modeling Assumptions
+
+- Reference temperature of 300 K.
+- Nondegenerate semiconductor statistics.
+- Parabolic-band approximation.
+- Effective density of states scales with T^(3/2).
+- Bandgap initially held constant.
+- Intrinsic carrier concentration will be calculated
+  rather than hardcoded into the simulation.
+
+### Validation
+
+Calculated intrinsic carrier concentrations will be
+compared against published room-temperature values
+and temperature-dependent curves.
+
+Differences between published parameter sets and
+calculated values will be documented.
