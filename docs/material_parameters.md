@@ -88,3 +88,26 @@ and temperature-dependent curves.
 
 Differences between published parameter sets and
 calculated values will be documented.
+
+
+## Effective Density of States
+
+| Parameter | Symbol | Silicon | 4H-SiC | Units |
+|---|---|---:|---:|---|
+| Conduction band effective DOS | Nc | 2.8e19 | 1.8e19 | cm^-3 |
+| Valence band effective DOS | Nv | 1.04e19 | 2.1e19 | cm^-3 |
+| Reference temperature | T_ref | 300 | 300 | K |
+
+### Modeling Assumptions
+
+- Nondegenerate semiconductor statistics.
+- Parabolic energy band approximation.
+- Constant density-of-states effective masses.
+- Effective density of states scales with T^(3/2).
+- Bandgap energy is initially held constant.
+- Intrinsic carrier concentration is calculated rather than hardcoded.
+
+### Sources
+
+- 4H-SiC: Kimoto and Cooper, Reference [2].
+- Silicon: Preliminary textbook values, specific source pending verification.
