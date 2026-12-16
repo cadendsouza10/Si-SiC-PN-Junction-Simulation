@@ -146,3 +146,37 @@ in Phase 6 to improve physical accuracy.
 ### Next Steps
 
 Proceed to Phase 1.4: Python Development Environment.
+
+## Phase 1.4 — Python Development Environment
+
+### Objective
+
+Establish a reproducible and modular computational
+environment for semiconductor device modeling.
+
+### Development Environment
+
+- Python
+- Visual Studio Code
+- Git and GitHub
+- Isolated Python virtual environment
+
+### Scientific Libraries
+
+- NumPy: Numerical calculations and parameter sweeps.
+- SciPy: Numerical integration and scientific solvers.
+- Matplotlib: Scientific visualization.
+- Pytest: Automated numerical verification.
+
+### Engineering Decisions
+
+- Separate semiconductor modeling code, documentation,
+  reference data, figures, and numerical tests.
+- Maintain project dependencies using requirements.txt.
+- Exclude virtual environments and cache files from
+  version control.
+- Develop reusable and independently testable modules.
+
+### Next Steps
+
+Proceed to Phase 1.5: Universal Physical Constants.
