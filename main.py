@@ -1,11 +1,23 @@
-from src.constants import q, k_B, k_B_eV, epsilon_0_SI, epsilon_0, h, hbar, m_0, T_ref, CM_TO_M, M_TO_CM, EV_TO_J, J_TO_EV
+from src.materials import Si, SiC
 
-# calculate thermal voltage
-V_T = k_B * T_ref / q  # thermal voltage, V
 
-print("Physical Constants Verification")
-print("--------------------------------")
-print(f"Temperature: {T_ref:.1f} K")
-print(f"Thermal voltage: {V_T:.6f} V")
-print(f"Thermal voltage: {V_T * 1000:.4f} mV")
-print(f"Boltzmann constant: {k_B_eV:.10e} eV/K")
+def display_material(material):
+    """Display semiconductor material properties."""
+
+    print(f"\nMaterial: {material.name}")
+    print("-" * 40)
+
+    print(f"Bandgap: {material.Eg:.2f} eV")
+    print(f"Relative permittivity: {material.epsilon_r}")
+    print(f"Absolute permittivity: {material.epsilon:.4e} F/cm")
+    print(f"Electron mobility: {material.mu_n} cm^2/V/s")
+    print(f"Hole mobility: {material.mu_p} cm^2/V/s")
+    print(f"Critical electric field: {material.E_crit:.2e} V/cm")
+    print(f"Thermal conductivity: {material.k_th} W/cm/K")
+    print(f"Conduction band DOS: {material.Nc_ref:.2e} cm^-3")
+    print(f"Valence band DOS: {material.Nv_ref:.2e} cm^-3")
+
+
+if __name__ == "__main__":
+    display_material(Si)
+    display_material(SiC)

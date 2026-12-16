@@ -226,3 +226,67 @@ calculation performed in Phase 1.3.
 ### Next Steps
 
 Proceed to Phase 1.6: Semiconductor Material Model.
+
+## Phase 1.6 — Semiconductor Material Model
+
+### Objective
+
+Develop a reusable computational representation of
+silicon and 4H-silicon carbide material properties.
+
+### Implementation
+
+Created src/materials.py containing a Semiconductor
+dataclass with the following properties:
+
+- Bandgap energy
+- Relative and absolute permittivity
+- Electron and hole mobility
+- Carrier saturation velocity
+- Critical electric field
+- Thermal conductivity
+- Conduction and valence band effective density of states
+- Reference temperature
+
+Created separate semiconductor objects for silicon
+and 4H-SiC using the preliminary material parameters
+established during Phases 1.2 and 1.3.
+
+### Engineering Decisions
+
+- Use Python dataclasses to organize material properties.
+- Use immutable reference material objects to prevent
+  accidental parameter modification.
+- Calculate absolute permittivity dynamically from
+  relative permittivity and vacuum permittivity.
+- Maintain consistent centimeter-based semiconductor units.
+- Separate material definitions from physical equations.
+- Allow the same simulation functions to operate on
+  different semiconductor materials.
+
+### Numerical Verification
+
+Absolute semiconductor permittivity:
+
+| Material | Permittivity (F/cm) |
+|---|---:|
+| Silicon | 1.0536e-12 |
+| 4H-SiC | 8.6771e-13 |
+
+Both material objects were successfully initialized
+and their properties were displayed through main.py.
+
+### Modeling Limitations
+
+- Material properties are preliminary reference values.
+- Temperature-dependent properties are not yet implemented.
+- Doping-dependent mobility is not yet implemented.
+- Crystal orientation and material anisotropy are simplified.
+- Critical electric field is treated as a constant.
+- Thermal conductivity values are representative selections
+  from the previously documented ranges.
+
+### Next Steps
+
+Proceed to Phase 1.7: Intrinsic Carrier Concentration
+Implementation.
