@@ -180,3 +180,49 @@ environment for semiconductor device modeling.
 ### Next Steps
 
 Proceed to Phase 1.5: Universal Physical Constants.
+
+## Phase 1.5 — Universal Physical Constants
+
+### Objective
+
+Establish a centralized physical constants module
+for consistent semiconductor device calculations.
+
+### Implementation
+
+Created src/constants.py containing:
+
+- Elementary charge
+- Boltzmann constant in J/K and eV/K
+- Vacuum permittivity in F/m and F/cm
+- Planck's constant
+- Reduced Planck's constant
+- Electron rest mass
+- Reference temperature
+- Unit conversion factors
+
+### Engineering Decisions
+
+- Use centimeter-based units for semiconductor
+  electrostatic and carrier transport calculations.
+- Use electronvolts for semiconductor bandgap energies.
+- Convert to SI units explicitly for quantum mechanical
+  calculations.
+- Derive related physical constants programmatically
+  to maintain mathematical consistency.
+- Centralize physical constants to prevent redundant
+  definitions across simulation modules.
+
+### Numerical Verification
+
+Calculated thermal voltage at 300 K:
+
+- Thermal voltage: 0.025852 V
+- Thermal voltage: 25.8520 mV
+
+The computational result agrees with the analytical
+calculation performed in Phase 1.3.
+
+### Next Steps
+
+Proceed to Phase 1.6: Semiconductor Material Model.
