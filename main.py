@@ -11,6 +11,8 @@ from src.simulation import (
     export_csv
 )
 
+from src.visualization import generate_temperature_plots
+
 
 def main():
 
@@ -40,16 +42,18 @@ def main():
         num_points=num_points
     )
 
-    # Export simulation results
+    # Define output directories
     project_root = Path(__file__).resolve().parent
 
-    output_path = (
-        project_root / "data" / "temperature_sweep.csv"
+    data_dir = project_root / "data"
+    figures_dir = project_root / "figures"
+
+    # Export numerical results
+    export_csv(
+        results,
+        data_dir / "temperature_sweep.csv"
     )
 
-    export_csv(results, output_path)
-
-    # Display simulation summary
     print("\nSimulation Results")
     print("-" * 45)
 
@@ -57,6 +61,18 @@ def main():
     print(f"Data columns: {len(results[0])}")
     print("Simulation completed successfully.")
     print("Results saved to: data/temperature_sweep.csv")
+
+    # Generate scientific figures
+    print("\nScientific Visualization")
+    print("-" * 45)
+
+    generate_temperature_plots(
+        results=results,
+        output_dir=figures_dir,
+        show=True
+    )
+
+    print("\nVisualization completed successfully.")
 
 
 if __name__ == "__main__":

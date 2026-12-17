@@ -340,3 +340,22 @@ data/temperature_sweep.csv
 ### Next Steps
 
 Phase 1.9 — Scientific Visualization.
+
+
+### Visual Verification
+
+All four generated figures were visually inspected.
+
+- Intrinsic carrier concentration exhibits the expected
+  temperature dependence.
+- Silicon maintains a significantly higher intrinsic
+  carrier concentration than 4H-SiC.
+- Effective conduction and valence band densities of
+  states follow the expected T^(3/2) relationship.
+- Thermal voltage increases linearly with temperature.
+- Graph labels, units, legends, and scaling are consistent.
+
+All four figures passed initial visual verification.
+
+Experimental validation and temperature-dependent
+bandgap modeling remain pending.

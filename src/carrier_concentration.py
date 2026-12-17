@@ -5,7 +5,6 @@ Includes thermal voltage, effective density of states, and intrinsic carrier con
 """
 
 import math
-
 from src.constants import q, k_B, k_B_eV
 from src.materials import Semiconductor
 
