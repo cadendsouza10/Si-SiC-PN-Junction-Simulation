@@ -290,3 +290,53 @@ and their properties were displayed through main.py.
 
 Proceed to Phase 1.7: Intrinsic Carrier Concentration
 Implementation.
+
+## Phase 1.8 — Initial Simulation Framework
+
+### Objective
+
+Develop a reusable simulation framework for automated
+parameter sweeps and structured data export.
+
+### Implementation
+
+- Created src/simulation.py.
+- Implemented NumPy-based temperature sweeps.
+- Implemented multi-material simulation support.
+- Organized simulation results using dictionaries.
+- Implemented automatic CSV export.
+- Updated main.py as the central simulation entry point.
+
+### Numerical Verification
+
+| Parameter | Result |
+|---|---|
+| Materials | Silicon and 4H-SiC |
+| Temperature range | 300–900 K |
+| Temperature increment | 1 K |
+| Points per material | 601 |
+| Total data points | 1202 |
+| Dataset columns | 6 |
+| Execution status | Successful |
+
+### Engineering Decisions
+
+The simulation framework was designed independently
+of the underlying semiconductor physics equations.
+
+Additional semiconductor materials can be introduced
+without modifying the temperature sweep algorithm.
+
+### Modeling Limitations
+
+- Bandgap energy remains temperature-independent.
+- High-temperature predictions are preliminary.
+- Experimental validation has not yet been performed.
+
+### Generated Output
+
+data/temperature_sweep.csv
+
+### Next Steps
+
+Phase 1.9 — Scientific Visualization.
