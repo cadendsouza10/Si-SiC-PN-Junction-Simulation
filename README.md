@@ -138,3 +138,15 @@ Texas A&M University
 ## References
 
 Scientific literature, textbooks, and material parameter sources will be documented in `docs/references.md` as the project progresses.
+
+
+
+
+Virtual startup codeblock:
+
+cd "C:\Users\caden\OneDrive\Desktop\Modeling of Si and SiC PN Junctions\Si-SiC-PN-Junction-Simulation"
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m pytest -q

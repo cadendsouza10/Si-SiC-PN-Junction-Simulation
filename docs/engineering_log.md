@@ -413,3 +413,17 @@ experimental validation remain pending.
 ### Next Steps
 
 Phase 2 — PN Junction Electrostatics.
+
+### Execution Verification
+
+Successfully initialized a 4H-SiC PN junction with:
+
+- Acceptor concentration: 1e18 cm^-3
+- Donor concentration: 1e16 cm^-3
+- Operating temperature: 300 K
+- Applied voltage: -10 V
+- Bias condition: Reverse bias
+- Thermal equilibrium: False
+
+The device initialization and reverse-bias
+classification produced the expected results.
