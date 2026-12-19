@@ -142,6 +142,7 @@ Scientific literature, textbooks, and material parameter sources will be documen
 
 
 
+
 Virtual startup codeblock:
 
 cd "C:\Users\caden\OneDrive\Desktop\Modeling of Si and SiC PN Junctions\Si-SiC-PN-Junction-Simulation"
@@ -150,3 +151,18 @@ python -m venv .venv
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 python -m pytest -q
+
+
+
+
+
+GitHub Commit:
+
+git add .
+git commit -m "Implement PN junction device model and bias classification"
+git push
+
+
+
+
+
